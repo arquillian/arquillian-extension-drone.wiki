@@ -93,4 +93,4 @@ AfterDronePrepared
 
 * Event flow:
 
-image::https://raw.githubusercontent.com/MatousJobanek/arquillian-extension-drone/event-flow/drone-spi/src/main/resources/event-flow.png[Drone 2 event flow]
+image::https://raw.githubusercontent.com/arquillian/arquillian-extension-drone/event-flow/drone-spi/src/main/resources/event-flow.png[Drone 2 event flow]
