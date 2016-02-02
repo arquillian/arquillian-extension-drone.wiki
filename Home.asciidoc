@@ -1,0 +1,13 @@
+===== Welcome to the wiki of the Arquillian Drone 2 extension!
+
+These pages can help if you want to migrate from the the older version - Arquillian Drone 1.
+For more information please read the https://docs.jboss.org/author/display/ARQ/Drone[project documentation]
+
+* For Users
+** The Drone 2 is completely backward compatible, so there is nothing necessary to be done to run Drone 1 tests with the new Drone 2 dependencies. 
+** For the new features introduced there in the Drone 2 please see: https://github.com/arquillian/arquillian-extension-drone/wiki/API-changes-in-Drone-2[API changes in Drone 2]
+
+* For Developers
+** For Drone extensions the Drone 2 is not fully backward compatible. The main reason are changes there in the events and DroneContext. 
+** Also new features like filters and commands have been added. 
+** For more information please see : https://github.com/arquillian/arquillian-extension-drone/wiki/SPI-changes-in-Drone-2[SPI changes in Drone 2]
